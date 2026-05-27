@@ -5,6 +5,10 @@
 output/*
 !output/.gitkeep
 
+# 输入目录 (只保留目录本身，忽略内容)
+input/*
+!input/.gitkeep
+
 # Python 缓存
 __pycache__/
 *.pyc
