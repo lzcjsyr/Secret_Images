@@ -1,8 +1,9 @@
 # 敏感凭证
 .env
 
-# 生成输出目录
-output/
+# 生成输出目录 (只保留目录本身，忽略内容)
+output/*
+!output/.gitkeep
 
 # Python 缓存
 __pycache__/
